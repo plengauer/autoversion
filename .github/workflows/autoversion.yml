@@ -42,7 +42,7 @@ jobs:
           secrets_to_redact: |-
             ${{ github.token }}
             ${{ secrets.ACTIONS_GITHUB_TOKEN || github.token }}
-      - uses: plengauer/autoversion@ed42468d28895f39ec708a2be388dfd5b7ac6625 # main
+      - uses: plengauer/autoversion@5b9d9ccb3d8b267e8e48e1a86db7bec5fa61f65f # main
         with:
           github_token: ${{ secrets.ACTIONS_GITHUB_TOKEN || github.token }}
           increments: ${{ github.ref_name == 'main' && 'major;minor' || 'patch' }}
