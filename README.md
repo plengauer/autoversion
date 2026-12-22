@@ -16,5 +16,6 @@ jobs:
       - uses: plengauer/autoversion@main # TODO pin to a version if needed
         with:
           github_token: ${{ secrets.MY_GITHUB_TOKEN }} # token for GITHUB for the user to create the PR, needs repo write permissions
+          copilot_token: ${{ github.token }} # optional, token for Copilot, needs copilot-requests: write
           openai_token: ${{ secrets.MY_OPENAI_TOKEN }} # token for OpenAI
 ```
