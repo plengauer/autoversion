@@ -47,7 +47,7 @@ jobs:
         uses: plengauer/github-token-broker@722a7f6a301356e67dabf296912ce4b72f9394e2 # v0.3.1
         with:
           url: ${{ vars.TOKEN_BROKER_URL }}
-      - uses: plengauer/autoversion@ddd924115aeea826293b7780ca350641ab4404ec # main
+      - uses: plengauer/autoversion@6a37265ce9b5268ecb05c23b50a8c10736e90baa # main
         with:
           github_token: ${{ steps.broker.outputs.token }}
           copilot_token: ${{ github.token }}
